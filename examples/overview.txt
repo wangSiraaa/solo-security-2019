@@ -1,0 +1,2 @@
+Harbor Relay training materials
+Synthetic issue A changed to resolved. See deck.json for the list of slides.
