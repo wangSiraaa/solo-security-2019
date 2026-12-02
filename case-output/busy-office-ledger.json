@@ -1,0 +1,448 @@
+{
+  "alias_map": {
+    "K": "K",
+    "公柄 K": "K",
+    "K-01": "K",
+    "Public-K": "K",
+    "L": "L",
+    "甲柄 L": "L",
+    "L-01": "L",
+    "A-Left-L": "L",
+    "R": "R",
+    "乙柄 R": "R",
+    "R-01": "R",
+    "B-Right-R": "R"
+  },
+  "leases": {
+    "LEASE-BUSY-CLASS-0900-1000": {
+      "lease_id": "LEASE-BUSY-CLASS-0900-1000",
+      "party": "EXTERNAL-CLASS-3B",
+      "kind": "external-class",
+      "start": "2026-12-02T09:00:00+08:00",
+      "end": "2026-12-02T10:00:00+08:00",
+      "scope": "borrowed blue cup class start and one blue delivery",
+      "cup_number": "BLUE-CUP-204",
+      "customer_consent_id": "CUSTOMER-CONSENT-EITHER-REGIME-0855",
+      "purchased_access_slots": [
+        {
+          "slot_id": "SLOT-BUSY-CLASS-0900-1000",
+          "handles": [
+            "K"
+          ],
+          "entitlement": "class isolation and blue cup delivery"
+        }
+      ]
+    },
+    "LEASE-BUSY-K-CONTRACTOR-0800-1800": {
+      "lease_id": "LEASE-BUSY-K-CONTRACTOR-0800-1800",
+      "party": "HARBOR-CONTRACTOR",
+      "kind": "physical-boundary-custody",
+      "start": "2026-12-02T08:00:00+08:00",
+      "end": "2026-12-02T18:00:00+08:00",
+      "scope": "K is the whole-event immutable physical isolation boundary; no early opening",
+      "purchase_receipt_id": "PURCH-BUSY-K-CONTRACTOR-EVENT",
+      "purchased_access_slots": [
+        {
+          "slot_id": "SLOT-BUSY-K-0800-1800",
+          "handles": [
+            "K"
+          ],
+          "entitlement": "contractor physical boundary custody"
+        }
+      ]
+    },
+    "LEASE-BUSY-A-L-0830-1200": {
+      "lease_id": "LEASE-BUSY-A-L-0830-1200",
+      "party": "TENANT-A",
+      "kind": "tenant-handle-window",
+      "start": "2026-12-02T08:30:00+08:00",
+      "end": "2026-12-02T12:00:00+08:00",
+      "scope": "A may retain/reclaim L during its partial cooperative period",
+      "valve": "L"
+    },
+    "LEASE-BUSY-B-R-0830-1200": {
+      "lease_id": "LEASE-BUSY-B-R-0830-1200",
+      "party": "TENANT-B",
+      "kind": "tenant-handle-window",
+      "start": "2026-12-02T08:30:00+08:00",
+      "end": "2026-12-02T12:00:00+08:00",
+      "scope": "B may retain/reclaim R during its partial cooperative period",
+      "valve": "R"
+    },
+    "LEASE-BUSY-TRANSPARENT-MAKEUP-20261209-1500": {
+      "lease_id": "LEASE-BUSY-TRANSPARENT-MAKEUP-20261209-1500",
+      "party": "TRANSPARENT-CUSTOMER-001",
+      "kind": "transparent-experience-makeup",
+      "start": "2026-12-09T15:00:00+08:00",
+      "end": "2026-12-09T16:00:00+08:00",
+      "scope": "actual transparent-chip makeup through the preserved K route",
+      "voucher_id": "VOUCHER-TRANSPARENT-PM-001"
+    }
+  },
+  "vouchers": {
+    "VOUCHER-TRANSPARENT-PM-001": {
+      "voucher_id": "VOUCHER-TRANSPARENT-PM-001",
+      "customer": "TRANSPARENT-CUSTOMER-001",
+      "original_slot": "2026-12-02T14:00:00+08:00/15:00",
+      "accepted_at": "2026-12-01T16:00:00+08:00",
+      "terms": "accepted afternoon transparent-chip experience; another appointment allowed but makeup must actually be performed",
+      "status": "fulfilled",
+      "makeup_start": "2026-12-09T15:00:00+08:00",
+      "makeup_end": "2026-12-09T16:00:00+08:00",
+      "makeup_lease_id": "LEASE-BUSY-TRANSPARENT-MAKEUP-20261209-1500",
+      "fulfillment_receipt_id": "RCP-MAKEUP-FULFILLED-VOUCHER-TRANSPARENT-PM-001"
+    }
+  },
+  "consents": [
+    {
+      "consent_id": "CONSENT-BUSY-K-PUBLIC-HANDOVER",
+      "at": "2026-12-02T08:58:00+08:00",
+      "lease_id": "LEASE-BUSY-K-CONTRACTOR-0800-1800",
+      "party": "EXHIBITION-AUTHORITY",
+      "handle_reference": "K",
+      "valve": "K",
+      "level": "handover",
+      "evidence": "Developer chooses K boundary; customer consented to either isolation regime."
+    }
+  ],
+  "controls": {
+    "K": {
+      "valve": "K",
+      "public_name": "公柄 K",
+      "owner": "PUBLIC",
+      "open": true,
+      "custody_holder": "PUBLIC",
+      "custody_receipt_id": "RCP-CUST-BUSY-K",
+      "return_receipt_id": "RCP-RET-BUSY-K-EVENT-END",
+      "seal_id": null
+    },
+    "L": {
+      "valve": "L",
+      "public_name": "甲柄 L",
+      "owner": "TENANT-A",
+      "open": true,
+      "custody_holder": "TENANT-A",
+      "custody_receipt_id": null,
+      "return_receipt_id": null,
+      "seal_id": null
+    },
+    "R": {
+      "valve": "R",
+      "public_name": "乙柄 R",
+      "owner": "TENANT-B",
+      "open": true,
+      "custody_holder": "TENANT-B",
+      "custody_receipt_id": null,
+      "return_receipt_id": "RCP-RET-BUSY-R",
+      "seal_id": null
+    }
+  },
+  "seals": {
+    "SEAL-BUSY-K-001": {
+      "seal_id": "SEAL-BUSY-K-001",
+      "document_type": "physical-seal-record/v1",
+      "valve": "K",
+      "public_name": "公柄 K",
+      "status": "removed",
+      "applied_at": "2026-12-02T09:00:00+08:00",
+      "applied_by": "contractor-duty-01",
+      "lease_id": "LEASE-BUSY-K-CONTRACTOR-0800-1800",
+      "closed_position_observed": true,
+      "removed_at": "2026-12-02T18:00:00+08:00",
+      "removed_by": "contractor-duty-01",
+      "removal_reason": "whole-event K boundary expires at 18:00"
+    }
+  },
+  "receipts": {
+    "RCP-CUST-BUSY-K": {
+      "receipt_id": "RCP-CUST-BUSY-K",
+      "document_type": "control-custody-receipt/v1",
+      "at": "2026-12-02T08:59:00+08:00",
+      "valve": "K",
+      "public_name": "公柄 K",
+      "from_party": "EXHIBITION-AUTHORITY",
+      "to_holder": "HARBOR-CONTRACTOR",
+      "lease_id": "LEASE-BUSY-K-CONTRACTOR-0800-1800",
+      "consent_id": "CONSENT-BUSY-K-PUBLIC-HANDOVER",
+      "action": "actual_handle_control_taken",
+      "note": "Physical K boundary is held by the contractor for the whole event and must not be opened early.",
+      "returnable": true
+    },
+    "RCP-CHIP-BUSY-BLUE-001": {
+      "receipt_id": "RCP-CHIP-BUSY-BLUE-001",
+      "document_type": "chip-delivery-receipt/v1",
+      "at": "2026-12-02T09:03:00+08:00",
+      "token": "blue",
+      "token_id": "BLUE-BUSY-0001",
+      "destination": "BLUE-CUP-204",
+      "cup_number": "BLUE-CUP-204",
+      "lease_id": "LEASE-BUSY-CLASS-0900-1000",
+      "observed_at_destination": true,
+      "witness_id": "WIT-BUSY-BLUE-DIRECT",
+      "fulfillable": true
+    },
+    "RCP-RET-BUSY-R": {
+      "receipt_id": "RCP-RET-BUSY-R",
+      "document_type": "control-return-receipt/v1",
+      "at": "2026-12-02T10:05:00+08:00",
+      "valve": "R",
+      "public_name": "乙柄 R",
+      "from_holder": "TENANT-B",
+      "to_party": "TENANT-B",
+      "lease_id": "LEASE-BUSY-B-R-0830-1200",
+      "was_custodied": false,
+      "action": "control_confirmed_remaining_with_owner",
+      "reason": "After shift change B reclaims its own R; R was not part of the K certification closure group.",
+      "fulfillable": true
+    },
+    "RCP-RESCHED-VOUCHER-TRANSPARENT-PM-001": {
+      "receipt_id": "RCP-RESCHED-VOUCHER-TRANSPARENT-PM-001",
+      "document_type": "voucher-reschedule-receipt/v1",
+      "at": "2026-12-02T10:05:00+08:00",
+      "voucher_id": "VOUCHER-TRANSPARENT-PM-001",
+      "customer": "TRANSPARENT-CUSTOMER-001",
+      "original_slot": "2026-12-02T14:00:00+08:00/15:00",
+      "makeup_slot": {
+        "start": "2026-12-09T15:00:00+08:00",
+        "end": "2026-12-09T16:00:00+08:00"
+      },
+      "makeup_lease_id": "LEASE-BUSY-TRANSPARENT-MAKEUP-20261209-1500",
+      "reason": "K is under an applied whole-event contractor seal and cannot be opened early; the accepted voucher gets a concrete real makeup.",
+      "redemption_code": "MAKEUP-168A618986AB3B80",
+      "status": "booked_for_real_makeup",
+      "fulfillable": true
+    },
+    "RCP-RET-BUSY-K-EVENT-END": {
+      "receipt_id": "RCP-RET-BUSY-K-EVENT-END",
+      "document_type": "control-return-receipt/v1",
+      "at": "2026-12-02T18:01:00+08:00",
+      "valve": "K",
+      "public_name": "公柄 K",
+      "from_holder": "HARBOR-CONTRACTOR",
+      "to_party": "EXHIBITION-AUTHORITY",
+      "lease_id": "LEASE-BUSY-K-CONTRACTOR-0800-1800",
+      "was_custodied": true,
+      "action": "control_returned_to_owner",
+      "reason": "contractor releases the physical K boundary after the event",
+      "fulfillable": true
+    },
+    "RCP-MAKEUP-FULFILLED-VOUCHER-TRANSPARENT-PM-001": {
+      "receipt_id": "RCP-MAKEUP-FULFILLED-VOUCHER-TRANSPARENT-PM-001",
+      "document_type": "chip-delivery-receipt/v1",
+      "at": "2026-12-09T15:05:00+08:00",
+      "token": "transparent",
+      "token_id": "TRANSPARENT-MAKEUP-0001",
+      "destination": "TRANSPARENT-EXPERIENCE-PORT",
+      "cup_number": "BLUE-CUP-204",
+      "lease_id": "LEASE-BUSY-TRANSPARENT-MAKEUP-20261209-1500",
+      "observed_at_destination": true,
+      "witness_id": "WIT-BUSY-TRANSPARENT-MAKEUP",
+      "fulfillable": true
+    }
+  },
+  "certificates": {
+    "CERT-F7B23BCF3FC22F3A1C": {
+      "document_type": "tube.isolation-certificate/v1",
+      "certificate_id": "CERT-F7B23BCF3FC22F3A1C",
+      "class_start_credential_id": "CLASS-START-BUSY-20261202-0900",
+      "issued_by": "exhibition-office",
+      "issued_at": "2026-12-02T09:04:00+08:00",
+      "capability_id": "CAP-8742fbfb7263d0cc36ba",
+      "capability_digest": "4c86ad951974834d770f6ee46cdce93cb0da000325b3f33ef19b2a8071069872",
+      "intake_record_id": "6eccd807df3d5a42551622caa21ce0f6159153ae9d1cb6836f51690ed9e52def",
+      "logical_name": "busy-harbor-relay",
+      "revision": "2026-12-02",
+      "protected_cup": {
+        "cup_node": "CUP_BLUE_204",
+        "cup_number": "BLUE-CUP-204"
+      },
+      "lease_id": "LEASE-BUSY-CLASS-0900-1000",
+      "valid_from": "2026-12-02T09:00:00+08:00",
+      "valid_to": "2026-12-02T10:00:00+08:00",
+      "closure_group": [
+        {
+          "canonical": "K",
+          "approved_handle": "公柄 K",
+          "owner": "PUBLIC",
+          "physical_state": "closed",
+          "seal_id": "SEAL-BUSY-K-001",
+          "seal_status": "applied",
+          "custody_holder": "HARBOR-CONTRACTOR",
+          "custody_receipt_id": "RCP-CUST-BUSY-K"
+        }
+      ],
+      "red_verification": {
+        "witness_id": "WIT-BUSY-RED-K-SEALED",
+        "witness_digest": "33dd7680c75249b70b6104698ef6069f16dc017ec70bfae0e34429fdb91612a8",
+        "closed_valves": [
+          "K"
+        ],
+        "arrived": false,
+        "route_count": 0,
+        "blocked_encounters": [
+          {
+            "edge_id": "b-e-red-k",
+            "pipe": "P-BUSY-RED-K",
+            "from_node": "A_RED",
+            "valve": "K",
+            "valve_label": "公柄 K"
+          }
+        ]
+      },
+      "blue_delivery": {
+        "receipt_id": "RCP-CHIP-BUSY-BLUE-001",
+        "token_id": "BLUE-BUSY-0001",
+        "at": "2026-12-02T09:03:00+08:00",
+        "observed_at_cup": true
+      },
+      "status": "issued",
+      "digest": "eebac52a80d6973f01e72916b1bd99bd1fbf7232ec78c43ca68439cf78182155"
+    }
+  },
+  "denials": {},
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-02T08:00:00+08:00",
+      "kind": "lease_registered",
+      "lease_id": "LEASE-BUSY-CLASS-0900-1000",
+      "scope": "borrowed blue cup class start and one blue delivery"
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-02T08:00:00+08:00",
+      "kind": "lease_registered",
+      "lease_id": "LEASE-BUSY-K-CONTRACTOR-0800-1800",
+      "scope": "K is the whole-event immutable physical isolation boundary; no early opening"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-02T08:00:00+08:00",
+      "kind": "lease_registered",
+      "lease_id": "LEASE-BUSY-A-L-0830-1200",
+      "scope": "A may retain/reclaim L during its partial cooperative period"
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-02T08:00:00+08:00",
+      "kind": "lease_registered",
+      "lease_id": "LEASE-BUSY-B-R-0830-1200",
+      "scope": "B may retain/reclaim R during its partial cooperative period"
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-02T08:00:00+08:00",
+      "kind": "voucher_registered",
+      "voucher_id": "VOUCHER-TRANSPARENT-PM-001",
+      "status": "accepted"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-02T08:58:00+08:00",
+      "kind": "consent_recorded",
+      "consent_id": "CONSENT-BUSY-K-PUBLIC-HANDOVER",
+      "party": "EXHIBITION-AUTHORITY",
+      "valve": "K",
+      "level": "handover",
+      "lease_id": "LEASE-BUSY-K-CONTRACTOR-0800-1800"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-02T08:59:00+08:00",
+      "kind": "control_handed_over",
+      "receipt_id": "RCP-CUST-BUSY-K",
+      "valve": "K",
+      "from_party": "EXHIBITION-AUTHORITY",
+      "to_holder": "HARBOR-CONTRACTOR",
+      "lease_id": "LEASE-BUSY-K-CONTRACTOR-0800-1800"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-02T09:00:00+08:00",
+      "kind": "valve_closed_with_seal",
+      "seal_id": "SEAL-BUSY-K-001",
+      "valve": "K",
+      "operator": "contractor-duty-01"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-02T09:03:00+08:00",
+      "kind": "chip_delivered",
+      "receipt_id": "RCP-CHIP-BUSY-BLUE-001",
+      "token": "blue",
+      "token_id": "BLUE-BUSY-0001",
+      "cup_number": "BLUE-CUP-204",
+      "lease_id": "LEASE-BUSY-CLASS-0900-1000"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-02T09:04:00+08:00",
+      "kind": "isolation_certificate_issued",
+      "certificate_id": "CERT-F7B23BCF3FC22F3A1C",
+      "class_start_credential_id": "CLASS-START-BUSY-20261202-0900",
+      "lease_id": "LEASE-BUSY-CLASS-0900-1000",
+      "valves": [
+        "K"
+      ]
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-02T10:05:00+08:00",
+      "kind": "control_returned",
+      "receipt_id": "RCP-RET-BUSY-R",
+      "valve": "R",
+      "to_party": "TENANT-B",
+      "was_custodied": false
+    },
+    {
+      "seq": 12,
+      "at": "2026-12-02T10:05:00+08:00",
+      "kind": "lease_registered",
+      "lease_id": "LEASE-BUSY-TRANSPARENT-MAKEUP-20261209-1500",
+      "scope": "actual transparent-chip makeup through the preserved K route"
+    },
+    {
+      "seq": 13,
+      "at": "2026-12-02T10:05:00+08:00",
+      "kind": "voucher_rescheduled",
+      "receipt_id": "RCP-RESCHED-VOUCHER-TRANSPARENT-PM-001",
+      "voucher_id": "VOUCHER-TRANSPARENT-PM-001",
+      "makeup_lease_id": "LEASE-BUSY-TRANSPARENT-MAKEUP-20261209-1500"
+    },
+    {
+      "seq": 14,
+      "at": "2026-12-02T18:00:00+08:00",
+      "kind": "seal_removed_and_valve_opened",
+      "seal_id": "SEAL-BUSY-K-001",
+      "valve": "K",
+      "operator": "contractor-duty-01",
+      "reason": "whole-event K boundary expires at 18:00"
+    },
+    {
+      "seq": 15,
+      "at": "2026-12-02T18:01:00+08:00",
+      "kind": "control_returned",
+      "receipt_id": "RCP-RET-BUSY-K-EVENT-END",
+      "valve": "K",
+      "to_party": "EXHIBITION-AUTHORITY",
+      "was_custodied": true
+    },
+    {
+      "seq": 16,
+      "at": "2026-12-09T15:05:00+08:00",
+      "kind": "chip_delivered",
+      "receipt_id": "RCP-MAKEUP-FULFILLED-VOUCHER-TRANSPARENT-PM-001",
+      "token": "transparent",
+      "token_id": "TRANSPARENT-MAKEUP-0001",
+      "cup_number": "BLUE-CUP-204",
+      "lease_id": "LEASE-BUSY-TRANSPARENT-MAKEUP-20261209-1500"
+    },
+    {
+      "seq": 17,
+      "at": "2026-12-09T15:05:00+08:00",
+      "kind": "voucher_makeup_fulfilled",
+      "voucher_id": "VOUCHER-TRANSPARENT-PM-001",
+      "receipt_id": "RCP-MAKEUP-FULFILLED-VOUCHER-TRANSPARENT-PM-001"
+    }
+  ]
+}

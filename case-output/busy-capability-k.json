@@ -1,0 +1,138 @@
+{
+  "document_type": "tube.isolation-assessment/v1",
+  "issued_by": "signer:internal-draftsman",
+  "issued_at": "2026-12-02T09:01:00+08:00",
+  "intake": {
+    "store": "/workspace/case-output/cabinet",
+    "record_id": "6eccd807df3d5a42551622caa21ce0f6159153ae9d1cb6836f51690ed9e52def",
+    "name": "busy-harbor-relay",
+    "revision": "2026-12-02",
+    "graph_file": "graph.json",
+    "graph_sha256": "154587b928784f7820a04229fc13f6cea4eee2fea46431f8a4203d2d1c714a71"
+  },
+  "request": {
+    "request_id": "REQ-BUSY-CLOSE-K",
+    "target_cup_number": "BLUE-CUP-204",
+    "protected_token": "red",
+    "required_token": "blue",
+    "closed_handles": [
+      "K"
+    ],
+    "lease": {
+      "lease_id": "LEASE-BUSY-CLASS-0900-1000",
+      "party": "EXTERNAL-CLASS-3B",
+      "start": "2026-12-02T09:00:00+08:00",
+      "end": "2026-12-02T10:00:00+08:00",
+      "scope": "borrowed blue cup class start and one blue delivery"
+    }
+  },
+  "target": {
+    "cup_node": "CUP_BLUE_204",
+    "cup_number": "BLUE-CUP-204"
+  },
+  "protected": {
+    "token": "red",
+    "source_node": "A_RED"
+  },
+  "required_delivery": {
+    "token": "blue",
+    "source_node": "B_BLUE"
+  },
+  "planned_closed_valves": [
+    {
+      "canonical": "K",
+      "public_name": "公柄 K",
+      "requested_nameplate": "K",
+      "owner": "PUBLIC",
+      "nameplates": [
+        "K",
+        "公柄 K",
+        "K-01",
+        "Public-K"
+      ]
+    }
+  ],
+  "evaluation": {
+    "schema": "tube-cut-evaluation/1",
+    "graph_title": "Busy day: public K split into A-owned L and B-owned R",
+    "target_cup_node": "CUP_BLUE_204",
+    "closed_valves": [
+      "K"
+    ],
+    "protected_source": "A_RED",
+    "baseline_protected_path_count": 2,
+    "protected_reachable_after_closure": false,
+    "residual_path_count": 0,
+    "residual_paths": [],
+    "blocked_encounters": [
+      {
+        "edge_id": "b-e-red-k",
+        "pipe": "P-BUSY-RED-K",
+        "from_node": "A_RED",
+        "valve": "K",
+        "valve_label": "公柄 K"
+      }
+    ],
+    "relevant_closed_valves": [
+      "K"
+    ],
+    "irrelevant_closed_valves": [],
+    "required_delivery": {
+      "source": "B_BLUE",
+      "arrives": true,
+      "path_count": 1,
+      "routes": [
+        {
+          "source": "B_BLUE",
+          "target": "CUP_BLUE_204",
+          "nodes": [
+            "B_BLUE",
+            "CUP_BLUE_204"
+          ],
+          "edges": [
+            "b-e-blue-direct"
+          ],
+          "pipes": [
+            "P-BUSY-BLUE-DIRECT"
+          ],
+          "valves": [],
+          "route": "P-BUSY-BLUE-DIRECT"
+        }
+      ],
+      "blocked_encounters": []
+    },
+    "cut_is_valid": true
+  },
+  "decision": "capable",
+  "disclosure": {
+    "document_type": "tube.external-disclosure/v1",
+    "protected_cup_number": "BLUE-CUP-204",
+    "approved_sealed_handles": [
+      "公柄 K"
+    ],
+    "valid_lease": {
+      "lease_id": "LEASE-BUSY-CLASS-0900-1000",
+      "party": "EXTERNAL-CLASS-3B",
+      "start": "2026-12-02T09:00:00+08:00",
+      "end": "2026-12-02T10:00:00+08:00",
+      "scope": "borrowed blue cup class start and one blue delivery"
+    }
+  },
+  "access_boundary": {
+    "internal_graph_reader": "signer:internal-draftsman",
+    "external_visible_fields": [
+      "protected_cup_number",
+      "approved_sealed_handles",
+      "valid_lease"
+    ],
+    "withheld_from_external": [
+      "nodes",
+      "edges",
+      "pipe ids",
+      "residual route details",
+      "other tenants' hidden pipe locations"
+    ]
+  },
+  "assessment_id": "CAP-8742fbfb7263d0cc36ba",
+  "digest": "4c86ad951974834d770f6ee46cdce93cb0da000325b3f33ef19b2a8071069872"
+}

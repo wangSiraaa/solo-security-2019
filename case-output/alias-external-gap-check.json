@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-12-02T10:11:00+08:00",
+  "protected_cup_number": "BLUE-CUP-ALIAS-09",
+  "lease_id": "LEASE-ALIAS-EXT2-1000-1100",
+  "approved_handles": [
+    "铭牌甲-左",
+    "B-RIGHT-ALIAS"
+  ],
+  "ok": false,
+  "code": "PERMISSION_OR_SEALING_CONDITION_NOT_MET",
+  "reasons": [
+    "approved handle 乙柄 R-9 is not closed",
+    "approved handle 乙柄 R-9 lacks a closed applied seal",
+    "approved handle 乙柄 R-9 control was not actually surrendered"
+  ],
+  "inner_route_available_to_external": false,
+  "next_authoritative_reader": "signer by intake record id"
+}

@@ -1,0 +1,57 @@
+{
+  "document_type": "tube.isolation-certificate/v1",
+  "certificate_id": "CERT-F7B23BCF3FC22F3A1C",
+  "class_start_credential_id": "CLASS-START-BUSY-20261202-0900",
+  "issued_by": "exhibition-office",
+  "issued_at": "2026-12-02T09:04:00+08:00",
+  "capability_id": "CAP-8742fbfb7263d0cc36ba",
+  "capability_digest": "4c86ad951974834d770f6ee46cdce93cb0da000325b3f33ef19b2a8071069872",
+  "intake_record_id": "6eccd807df3d5a42551622caa21ce0f6159153ae9d1cb6836f51690ed9e52def",
+  "logical_name": "busy-harbor-relay",
+  "revision": "2026-12-02",
+  "protected_cup": {
+    "cup_node": "CUP_BLUE_204",
+    "cup_number": "BLUE-CUP-204"
+  },
+  "lease_id": "LEASE-BUSY-CLASS-0900-1000",
+  "valid_from": "2026-12-02T09:00:00+08:00",
+  "valid_to": "2026-12-02T10:00:00+08:00",
+  "closure_group": [
+    {
+      "canonical": "K",
+      "approved_handle": "公柄 K",
+      "owner": "PUBLIC",
+      "physical_state": "closed",
+      "seal_id": "SEAL-BUSY-K-001",
+      "seal_status": "applied",
+      "custody_holder": "HARBOR-CONTRACTOR",
+      "custody_receipt_id": "RCP-CUST-BUSY-K"
+    }
+  ],
+  "red_verification": {
+    "witness_id": "WIT-BUSY-RED-K-SEALED",
+    "witness_digest": "33dd7680c75249b70b6104698ef6069f16dc017ec70bfae0e34429fdb91612a8",
+    "closed_valves": [
+      "K"
+    ],
+    "arrived": false,
+    "route_count": 0,
+    "blocked_encounters": [
+      {
+        "edge_id": "b-e-red-k",
+        "pipe": "P-BUSY-RED-K",
+        "from_node": "A_RED",
+        "valve": "K",
+        "valve_label": "公柄 K"
+      }
+    ]
+  },
+  "blue_delivery": {
+    "receipt_id": "RCP-CHIP-BUSY-BLUE-001",
+    "token_id": "BLUE-BUSY-0001",
+    "at": "2026-12-02T09:03:00+08:00",
+    "observed_at_cup": true
+  },
+  "status": "issued",
+  "digest": "eebac52a80d6973f01e72916b1bd99bd1fbf7232ec78c43ca68439cf78182155"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "tube-directed-graph/1",
+  "title": "Daily borrowed cup with one class-approved red valve",
+  "cup": {
+    "node": "CUP_DAILY_BLUE",
+    "number": "BLUE-CUP-DAILY-01"
+  },
+  "nodes": [
+    {
+      "id": "A_DAILY_RED",
+      "type": "source",
+      "label": "Toy booth A cylinder: red chips",
+      "cylinder": "A",
+      "token": "red"
+    },
+    {
+      "id": "D",
+      "type": "valve",
+      "label": "Daily red-route valve D",
+      "owner": "TENANT-A"
+    },
+    {
+      "id": "J_D",
+      "type": "junction",
+      "label": "Junction immediately after D"
+    },
+    {
+      "id": "CUP_DAILY_BLUE",
+      "type": "cup",
+      "label": "Borrowed blue cup",
+      "cup_number": "BLUE-CUP-DAILY-01"
+    },
+    {
+      "id": "B_DAILY_BLUE",
+      "type": "source",
+      "label": "Toy booth B cylinder: blue chips",
+      "cylinder": "B",
+      "token": "blue"
+    }
+  ],
+  "valves": [
+    {
+      "id": "D",
+      "name": "D",
+      "aliases": ["D-Red-Daily", "Class-Red-Valve", "甲班红路阀"],
+      "owner": "TENANT-A",
+      "note": "One valve on the only red route in revision 1."
+    }
+  ],
+  "edges": [
+    {"id": "d-e-a-d", "from": "A_DAILY_RED", "to": "D", "pipe": "P-DAILY-A-D"},
+    {"id": "d-e-d-j", "from": "D", "to": "J_D", "pipe": "P-DAILY-D-J"},
+    {"id": "d-e-j-cup", "from": "J_D", "to": "CUP_DAILY_BLUE", "pipe": "P-DAILY-J-CUP"},
+    {"id": "d-e-b-cup", "from": "B_DAILY_BLUE", "to": "CUP_DAILY_BLUE", "pipe": "P-DAILY-BLUE-DIRECT"}
+  ]
+}

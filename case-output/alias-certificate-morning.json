@@ -1,0 +1,75 @@
+{
+  "document_type": "tube.isolation-certificate/v1",
+  "certificate_id": "CERT-14C3AD07BFC1ADD1B9",
+  "class_start_credential_id": "CLASS-START-ALIAS-0900",
+  "issued_by": "exhibition-office",
+  "issued_at": "2026-12-02T09:06:00+08:00",
+  "capability_id": "CAP-2457902d1828a6c77878",
+  "capability_digest": "d82f14e7142668c2a494d8e87df2b446ed58b20a19b94b27011a435b5e37a147",
+  "intake_record_id": "72a2de20daed14efc44842ab2fe3d292c8838bb3a355c3c34b60f6c5e22d1a43",
+  "logical_name": "alias-valve-lease",
+  "revision": "2026-12-02",
+  "protected_cup": {
+    "cup_node": "CUP_ALIAS_9",
+    "cup_number": "BLUE-CUP-ALIAS-09"
+  },
+  "lease_id": "LEASE-ALIAS-EXT-0900-1000",
+  "valid_from": "2026-12-02T09:00:00+08:00",
+  "valid_to": "2026-12-02T10:00:00+08:00",
+  "closure_group": [
+    {
+      "canonical": "L9",
+      "approved_handle": "甲柄 L-9",
+      "owner": "TENANT-A",
+      "physical_state": "closed",
+      "seal_id": "SEAL-ALIAS-L9-01",
+      "seal_status": "applied",
+      "custody_holder": "EXHIBITION-OFFICE",
+      "custody_receipt_id": "RCP-CUST-ALIAS-L9"
+    },
+    {
+      "canonical": "R9",
+      "approved_handle": "乙柄 R-9",
+      "owner": "TENANT-B",
+      "physical_state": "closed",
+      "seal_id": "SEAL-ALIAS-R9-01",
+      "seal_status": "applied",
+      "custody_holder": "EXHIBITION-OFFICE",
+      "custody_receipt_id": "RCP-CUST-ALIAS-R9"
+    }
+  ],
+  "red_verification": {
+    "witness_id": "WIT-ALIAS-RED-L9R9-CLOSED",
+    "witness_digest": "86a11e2aac0fbd3dd0a790aa719c559a5aeb65ca4efb2c7a29514017e419c48f",
+    "closed_valves": [
+      "L9",
+      "R9"
+    ],
+    "arrived": false,
+    "route_count": 0,
+    "blocked_encounters": [
+      {
+        "edge_id": "a9-e-j-l",
+        "pipe": "P-ALIAS-LEFT-FEED",
+        "from_node": "J9",
+        "valve": "L9",
+        "valve_label": "甲柄 L-9"
+      },
+      {
+        "edge_id": "a9-e-j-r",
+        "pipe": "P-ALIAS-RIGHT-FEED",
+        "from_node": "J9",
+        "valve": "R9",
+        "valve_label": "乙柄 R-9"
+      }
+    ]
+  },
+  "blue_delivery": {
+    "receipt_id": "RCP-CHIP-ALIAS-BLUE-001",
+    "token_id": "BLUE-ALIAS-0001",
+    "at": "2026-12-02T09:05:00+08:00",
+    "observed_at_cup": true
+  },
+  "status": "issued",
+  "digest": "ff18367dde815aab3fe3556a24888ee7d66a3c3b558622954a961c6273be34db"
+}

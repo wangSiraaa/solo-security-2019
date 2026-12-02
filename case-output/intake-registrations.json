@@ -1,0 +1,54 @@
+[
+  {
+    "key": "daily_v1",
+    "name": "daily-red-valve",
+    "revision": "1",
+    "record_id": "d1fa26f311715dfab4af89da840f4c18f93752ad81a504c55d090ae58f0aee72",
+    "manifest": [
+      {
+        "name": "graph.json",
+        "size": 1479,
+        "sha256": "786016097be5d2b41fc6c737b73bafbc18239b635a95bf68113eb33696b13fdd"
+      }
+    ]
+  },
+  {
+    "key": "daily_v2",
+    "name": "daily-red-valve",
+    "revision": "2",
+    "record_id": "1614b570f6d308f9c2d9494434ab9a4643c527dd05fa3bf32c1a044318890d34",
+    "manifest": [
+      {
+        "name": "graph.json",
+        "size": 1808,
+        "sha256": "e1037d35745a64b1d37c73cd168c5ef181bcd563f98c1ec98b5ddb769484ff01"
+      }
+    ]
+  },
+  {
+    "key": "busy_v1",
+    "name": "busy-harbor-relay",
+    "revision": "2026-12-02",
+    "record_id": "6eccd807df3d5a42551622caa21ce0f6159153ae9d1cb6836f51690ed9e52def",
+    "manifest": [
+      {
+        "name": "graph.json",
+        "size": 2177,
+        "sha256": "154587b928784f7820a04229fc13f6cea4eee2fea46431f8a4203d2d1c714a71"
+      }
+    ]
+  },
+  {
+    "key": "alias_v1",
+    "name": "alias-valve-lease",
+    "revision": "2026-12-02",
+    "record_id": "72a2de20daed14efc44842ab2fe3d292c8838bb3a355c3c34b60f6c5e22d1a43",
+    "manifest": [
+      {
+        "name": "graph.json",
+        "size": 2167,
+        "sha256": "bcf64b97082e4253c06a99009bf4ca84f73b72066b2f3dace282c8a6add52308"
+      }
+    ]
+  }
+]

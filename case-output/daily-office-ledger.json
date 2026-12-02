@@ -1,0 +1,338 @@
+{
+  "alias_map": {
+    "D": "D",
+    "D-Red-Daily": "D",
+    "Class-Red-Valve": "D",
+    "甲班红路阀": "D"
+  },
+  "leases": {
+    "LEASE-DAILY-CLASS-0800-0830": {
+      "lease_id": "LEASE-DAILY-CLASS-0800-0830",
+      "party": "EXTERNAL-CLASS-DAILY",
+      "kind": "external-class",
+      "start": "2026-12-02T08:00:00+08:00",
+      "end": "2026-12-02T08:30:00+08:00",
+      "scope": "daily borrowed blue cup and one class-approved red valve",
+      "cup_number": "BLUE-CUP-DAILY-01",
+      "class_wide_permission_id": "CLASS-PERM-DAILY-D-FULL",
+      "purchased_access_slots": [
+        {
+          "slot_id": "SLOT-DAILY-0800-0830",
+          "handles": [
+            "D"
+          ],
+          "entitlement": "close the one class-approved red valve"
+        }
+      ]
+    }
+  },
+  "vouchers": {},
+  "consents": [
+    {
+      "consent_id": "CONSENT-DAILY-A-VIEW",
+      "at": "2026-12-02T07:55:00+08:00",
+      "lease_id": "LEASE-DAILY-CLASS-0800-0830",
+      "party": "TENANT-A",
+      "handle_reference": "D",
+      "valve": "D",
+      "level": "view_only",
+      "evidence": "A signed inspection/observation permission only; no handle transfer."
+    },
+    {
+      "consent_id": "CONSENT-DAILY-A-HANDOVER",
+      "at": "2026-12-02T08:05:00+08:00",
+      "lease_id": "LEASE-DAILY-CLASS-0800-0830",
+      "party": "TENANT-A",
+      "handle_reference": "D",
+      "valve": "D",
+      "level": "handover",
+      "evidence": "A now agrees to surrender the actual D handle for the contracted shift."
+    }
+  ],
+  "controls": {
+    "D": {
+      "valve": "D",
+      "public_name": "甲班红路阀 D",
+      "owner": "TENANT-A",
+      "open": true,
+      "custody_holder": "TENANT-A",
+      "custody_receipt_id": "RCP-CUST-DAILY-D",
+      "return_receipt_id": "RCP-RET-DAILY-D",
+      "seal_id": null
+    }
+  },
+  "seals": {
+    "SEAL-DAILY-D-001": {
+      "seal_id": "SEAL-DAILY-D-001",
+      "document_type": "physical-seal-record/v1",
+      "valve": "D",
+      "public_name": "甲班红路阀 D",
+      "status": "removed",
+      "applied_at": "2026-12-02T08:07:00+08:00",
+      "applied_by": "office-duty-01",
+      "lease_id": "LEASE-DAILY-CLASS-0800-0830",
+      "closed_position_observed": true,
+      "removed_at": "2026-12-02T08:35:00+08:00",
+      "removed_by": "office-duty-01",
+      "removal_reason": "daily contract shift ended; tenant A restores the routine valve"
+    }
+  },
+  "receipts": {
+    "RCP-CUST-DAILY-D": {
+      "receipt_id": "RCP-CUST-DAILY-D",
+      "document_type": "control-custody-receipt/v1",
+      "at": "2026-12-02T08:06:00+08:00",
+      "valve": "D",
+      "public_name": "甲班红路阀 D",
+      "from_party": "TENANT-A",
+      "to_holder": "EXHIBITION-OFFICE",
+      "lease_id": "LEASE-DAILY-CLASS-0800-0830",
+      "consent_id": "CONSENT-DAILY-A-HANDOVER",
+      "action": "actual_handle_control_taken",
+      "note": null,
+      "returnable": true
+    },
+    "RCP-CHIP-DAILY-BLUE-001": {
+      "receipt_id": "RCP-CHIP-DAILY-BLUE-001",
+      "document_type": "chip-delivery-receipt/v1",
+      "at": "2026-12-02T08:09:00+08:00",
+      "token": "blue",
+      "token_id": "BLUE-DAILY-0001",
+      "destination": "BLUE-CUP-DAILY-01",
+      "cup_number": "BLUE-CUP-DAILY-01",
+      "lease_id": "LEASE-DAILY-CLASS-0800-0830",
+      "observed_at_destination": true,
+      "witness_id": "WIT-DAILY-BLUE-DIRECT",
+      "fulfillable": true
+    },
+    "RCP-RET-DAILY-D": {
+      "receipt_id": "RCP-RET-DAILY-D",
+      "document_type": "control-return-receipt/v1",
+      "at": "2026-12-02T08:36:00+08:00",
+      "valve": "D",
+      "public_name": "甲班红路阀 D",
+      "from_holder": "EXHIBITION-OFFICE",
+      "to_party": "TENANT-A",
+      "lease_id": "LEASE-DAILY-CLASS-0800-0830",
+      "was_custodied": true,
+      "action": "control_returned_to_owner",
+      "reason": "tenant reclaims permitted handle window",
+      "fulfillable": true
+    }
+  },
+  "certificates": {
+    "CERT-830A1D3B1AB17AC9E2": {
+      "document_type": "tube.isolation-certificate/v1",
+      "certificate_id": "CERT-830A1D3B1AB17AC9E2",
+      "class_start_credential_id": "CLASS-START-DAILY-0800",
+      "issued_by": "exhibition-office",
+      "issued_at": "2026-12-02T08:10:00+08:00",
+      "capability_id": "CAP-1dc27e8511154f30e9c2",
+      "capability_digest": "b095592ab61b3376f5a3f5805efe178109c6be1fd439363ef22d9dd5c8d64f11",
+      "intake_record_id": "d1fa26f311715dfab4af89da840f4c18f93752ad81a504c55d090ae58f0aee72",
+      "logical_name": "daily-red-valve",
+      "revision": "1",
+      "protected_cup": {
+        "cup_node": "CUP_DAILY_BLUE",
+        "cup_number": "BLUE-CUP-DAILY-01"
+      },
+      "lease_id": "LEASE-DAILY-CLASS-0800-0830",
+      "valid_from": "2026-12-02T08:00:00+08:00",
+      "valid_to": "2026-12-02T08:30:00+08:00",
+      "closure_group": [
+        {
+          "canonical": "D",
+          "approved_handle": "D",
+          "owner": "TENANT-A",
+          "physical_state": "closed",
+          "seal_id": "SEAL-DAILY-D-001",
+          "seal_status": "applied",
+          "custody_holder": "EXHIBITION-OFFICE",
+          "custody_receipt_id": "RCP-CUST-DAILY-D"
+        }
+      ],
+      "red_verification": {
+        "witness_id": "WIT-DAILY-RED-AFTER-SEAL",
+        "witness_digest": "7890d311f1bcccf66d68ddeddc3afd6eeda2c8aa948ff5fdb42c5f935bd1e527",
+        "closed_valves": [
+          "D"
+        ],
+        "arrived": false,
+        "route_count": 0,
+        "blocked_encounters": [
+          {
+            "edge_id": "d-e-a-d",
+            "pipe": "P-DAILY-A-D",
+            "from_node": "A_DAILY_RED",
+            "valve": "D",
+            "valve_label": "D"
+          }
+        ]
+      },
+      "blue_delivery": {
+        "receipt_id": "RCP-CHIP-DAILY-BLUE-001",
+        "token_id": "BLUE-DAILY-0001",
+        "at": "2026-12-02T08:09:00+08:00",
+        "observed_at_cup": true
+      },
+      "status": "issued",
+      "digest": "996080342cfcf67a5c94de52e196b00b5e010caa04b479944fd991e7c8d9eb9f"
+    }
+  },
+  "denials": {
+    "DENY-0001": {
+      "document_type": "office-denial-notice/v1",
+      "denial_id": "DENY-0001",
+      "at": "2026-12-02T08:00:00+08:00",
+      "code": "VIEW_ONLY_CONSENT_CANNOT_TRANSFER_CONTROL",
+      "reasons": [
+        "TENANT-A signed permission to inspect D, but did not hand over the handle"
+      ],
+      "context": {
+        "handle": "D",
+        "lease_id": "LEASE-DAILY-CLASS-0800-0830"
+      },
+      "actionable_next_steps": [
+        "obtain the missing handover consent and actual custody receipt",
+        "apply the matching physical seal and close the canonical valve set",
+        "or register and assess a different graph-valid closure under a valid lease"
+      ],
+      "fulfillable_receipt": true
+    },
+    "DENY-0002": {
+      "document_type": "office-denial-notice/v1",
+      "denial_id": "DENY-0002",
+      "at": "2026-12-02T08:03:00+08:00",
+      "code": "ISOLATION_CERTIFICATE_REFUSED",
+      "reasons": [
+        "one blue chip was not observed at the cup",
+        "valve D is physically open",
+        "valve D has no actually applied matching seal",
+        "control D was not actually handed over and held by the authorized custodian"
+      ],
+      "context": {
+        "capability_id": "CAP-1dc27e8511154f30e9c2",
+        "intake_record_id": "d1fa26f311715dfab4af89da840f4c18f93752ad81a504c55d090ae58f0aee72",
+        "lease_id": "LEASE-DAILY-CLASS-0800-0830",
+        "planned_closed_valves": [
+          "D"
+        ]
+      },
+      "actionable_next_steps": [
+        "obtain the missing handover consent and actual custody receipt",
+        "apply the matching physical seal and close the canonical valve set",
+        "or register and assess a different graph-valid closure under a valid lease"
+      ],
+      "fulfillable_receipt": true
+    }
+  },
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-02T07:50:00+08:00",
+      "kind": "lease_registered",
+      "lease_id": "LEASE-DAILY-CLASS-0800-0830",
+      "scope": "daily borrowed blue cup and one class-approved red valve"
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-02T07:55:00+08:00",
+      "kind": "consent_recorded",
+      "consent_id": "CONSENT-DAILY-A-VIEW",
+      "party": "TENANT-A",
+      "valve": "D",
+      "level": "view_only",
+      "lease_id": "LEASE-DAILY-CLASS-0800-0830"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-02T08:00:00+08:00",
+      "kind": "certificate_or_control_refused",
+      "denial_id": "DENY-0001",
+      "code": "VIEW_ONLY_CONSENT_CANNOT_TRANSFER_CONTROL",
+      "reasons": [
+        "TENANT-A signed permission to inspect D, but did not hand over the handle"
+      ]
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-02T08:03:00+08:00",
+      "kind": "certificate_or_control_refused",
+      "denial_id": "DENY-0002",
+      "code": "ISOLATION_CERTIFICATE_REFUSED",
+      "reasons": [
+        "one blue chip was not observed at the cup",
+        "valve D is physically open",
+        "valve D has no actually applied matching seal",
+        "control D was not actually handed over and held by the authorized custodian"
+      ]
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-02T08:05:00+08:00",
+      "kind": "consent_recorded",
+      "consent_id": "CONSENT-DAILY-A-HANDOVER",
+      "party": "TENANT-A",
+      "valve": "D",
+      "level": "handover",
+      "lease_id": "LEASE-DAILY-CLASS-0800-0830"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-02T08:06:00+08:00",
+      "kind": "control_handed_over",
+      "receipt_id": "RCP-CUST-DAILY-D",
+      "valve": "D",
+      "from_party": "TENANT-A",
+      "to_holder": "EXHIBITION-OFFICE",
+      "lease_id": "LEASE-DAILY-CLASS-0800-0830"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-02T08:07:00+08:00",
+      "kind": "valve_closed_with_seal",
+      "seal_id": "SEAL-DAILY-D-001",
+      "valve": "D",
+      "operator": "office-duty-01"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-02T08:09:00+08:00",
+      "kind": "chip_delivered",
+      "receipt_id": "RCP-CHIP-DAILY-BLUE-001",
+      "token": "blue",
+      "token_id": "BLUE-DAILY-0001",
+      "cup_number": "BLUE-CUP-DAILY-01",
+      "lease_id": "LEASE-DAILY-CLASS-0800-0830"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-02T08:10:00+08:00",
+      "kind": "isolation_certificate_issued",
+      "certificate_id": "CERT-830A1D3B1AB17AC9E2",
+      "class_start_credential_id": "CLASS-START-DAILY-0800",
+      "lease_id": "LEASE-DAILY-CLASS-0800-0830",
+      "valves": [
+        "D"
+      ]
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-02T08:35:00+08:00",
+      "kind": "seal_removed_and_valve_opened",
+      "seal_id": "SEAL-DAILY-D-001",
+      "valve": "D",
+      "operator": "office-duty-01",
+      "reason": "daily contract shift ended; tenant A restores the routine valve"
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-02T08:36:00+08:00",
+      "kind": "control_returned",
+      "receipt_id": "RCP-RET-DAILY-D",
+      "valve": "D",
+      "to_party": "TENANT-A",
+      "was_custodied": true
+    }
+  ]
+}

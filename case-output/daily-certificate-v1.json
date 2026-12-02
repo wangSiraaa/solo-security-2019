@@ -1,0 +1,57 @@
+{
+  "document_type": "tube.isolation-certificate/v1",
+  "certificate_id": "CERT-830A1D3B1AB17AC9E2",
+  "class_start_credential_id": "CLASS-START-DAILY-0800",
+  "issued_by": "exhibition-office",
+  "issued_at": "2026-12-02T08:10:00+08:00",
+  "capability_id": "CAP-1dc27e8511154f30e9c2",
+  "capability_digest": "b095592ab61b3376f5a3f5805efe178109c6be1fd439363ef22d9dd5c8d64f11",
+  "intake_record_id": "d1fa26f311715dfab4af89da840f4c18f93752ad81a504c55d090ae58f0aee72",
+  "logical_name": "daily-red-valve",
+  "revision": "1",
+  "protected_cup": {
+    "cup_node": "CUP_DAILY_BLUE",
+    "cup_number": "BLUE-CUP-DAILY-01"
+  },
+  "lease_id": "LEASE-DAILY-CLASS-0800-0830",
+  "valid_from": "2026-12-02T08:00:00+08:00",
+  "valid_to": "2026-12-02T08:30:00+08:00",
+  "closure_group": [
+    {
+      "canonical": "D",
+      "approved_handle": "D",
+      "owner": "TENANT-A",
+      "physical_state": "closed",
+      "seal_id": "SEAL-DAILY-D-001",
+      "seal_status": "applied",
+      "custody_holder": "EXHIBITION-OFFICE",
+      "custody_receipt_id": "RCP-CUST-DAILY-D"
+    }
+  ],
+  "red_verification": {
+    "witness_id": "WIT-DAILY-RED-AFTER-SEAL",
+    "witness_digest": "7890d311f1bcccf66d68ddeddc3afd6eeda2c8aa948ff5fdb42c5f935bd1e527",
+    "closed_valves": [
+      "D"
+    ],
+    "arrived": false,
+    "route_count": 0,
+    "blocked_encounters": [
+      {
+        "edge_id": "d-e-a-d",
+        "pipe": "P-DAILY-A-D",
+        "from_node": "A_DAILY_RED",
+        "valve": "D",
+        "valve_label": "D"
+      }
+    ]
+  },
+  "blue_delivery": {
+    "receipt_id": "RCP-CHIP-DAILY-BLUE-001",
+    "token_id": "BLUE-DAILY-0001",
+    "at": "2026-12-02T08:09:00+08:00",
+    "observed_at_cup": true
+  },
+  "status": "issued",
+  "digest": "996080342cfcf67a5c94de52e196b00b5e010caa04b479944fd991e7c8d9eb9f"
+}

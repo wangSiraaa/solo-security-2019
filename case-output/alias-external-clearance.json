@@ -1,0 +1,18 @@
+{
+  "document_type": "tube.external-clearance/v1",
+  "class_start_credential_id": "CLASS-START-ALIAS-0900",
+  "certificate_id": "CERT-14C3AD07BFC1ADD1B9",
+  "certificate_digest": "ff18367dde815aab3fe3556a24888ee7d66a3c3b558622954a961c6273be34db",
+  "protected_cup_number": "BLUE-CUP-ALIAS-09",
+  "approved_sealed_handles": [
+    "甲柄 L-9",
+    "乙柄 R-9"
+  ],
+  "valid_lease": {
+    "lease_id": "LEASE-ALIAS-EXT-0900-1000",
+    "start": "2026-12-02T09:00:00+08:00",
+    "end": "2026-12-02T10:00:00+08:00"
+  },
+  "issued_at": "2026-12-02T09:06:00+08:00",
+  "status": "certified"
+}

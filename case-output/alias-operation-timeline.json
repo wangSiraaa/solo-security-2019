@@ -1,0 +1,82 @@
+[
+  {
+    "at": "08:50",
+    "operation": "initial exhaustive reachability",
+    "actual": "red has 2 open routes; blue direct open"
+  },
+  {
+    "at": "09:00",
+    "operation": "resolve aliases and seize L9/R9",
+    "receipts": [
+      "RCP-CUST-ALIAS-L9",
+      "RCP-CUST-ALIAS-R9"
+    ]
+  },
+  {
+    "at": "09:01",
+    "operation": "close and seal L9/R9",
+    "seals": [
+      "SEAL-ALIAS-L9-01",
+      "SEAL-ALIAS-R9-01"
+    ],
+    "physical": "断"
+  },
+  {
+    "at": "09:04",
+    "operation": "same-set red/blue replay",
+    "actual": "red blocked; blue arrives"
+  },
+  {
+    "at": "09:06",
+    "operation": "issue class certificate",
+    "certificate": "CERT-14C3AD07BFC1ADD1B9",
+    "credential": "CLASS-START-ALIAS-0900"
+  },
+  {
+    "at": "10:01",
+    "operation": "external recheck after lease end",
+    "result": "PERMISSION_OR_SEALING_CONDITION_NOT_MET"
+  },
+  {
+    "at": "10:06",
+    "operation": "remove R9 seal, open R9",
+    "seal": "SEAL-ALIAS-R9-01",
+    "physical": "通"
+  },
+  {
+    "at": "10:07",
+    "operation": "return R9 to B",
+    "receipt": "RCP-RET-ALIAS-R9"
+  },
+  {
+    "at": "10:10",
+    "operation": "successor certificate attempt",
+    "result": "ISOLATION_CERTIFICATE_REFUSED"
+  },
+  {
+    "at": "10:11",
+    "operation": "external independent condition check",
+    "result": "PERMISSION_OR_SEALING_CONDITION_NOT_MET"
+  },
+  {
+    "at": "10:12",
+    "operation": "signer queries intake record for inner residual branch",
+    "route": "P-ALIAS-RED-K9 -> P-ALIAS-K9-FORK -> P-ALIAS-RIGHT-FEED -> P-ALIAS-RIGHT-CUP"
+  },
+  {
+    "at": "10:20",
+    "operation": "remove L9 seal and open L9",
+    "seal": "SEAL-ALIAS-L9-01",
+    "physical": "通"
+  },
+  {
+    "at": "10:21",
+    "operation": "return L9 to A",
+    "receipt": "RCP-RET-ALIAS-L9"
+  },
+  {
+    "at": "11:05",
+    "operation": "transparent voucher actual delivery",
+    "receipt": "RCP-MAKEUP-FULFILLED-VOUCHER-ALIAS-T-001"
+  }
+]

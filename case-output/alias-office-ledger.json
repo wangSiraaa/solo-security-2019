@@ -1,0 +1,587 @@
+{
+  "alias_map": {
+    "K9": "K9",
+    "公柄 K-9": "K9",
+    "K9-PUBLIC": "K9",
+    "公共闸 K9": "K9",
+    "L9": "L9",
+    "甲柄 L-9": "L9",
+    "铭牌甲-左": "L9",
+    "A-LEFT-ALIAS": "L9",
+    "A-Lane-L": "L9",
+    "R9": "R9",
+    "乙柄 R-9": "R9",
+    "铭牌乙-右": "R9",
+    "B-RIGHT-ALIAS": "R9",
+    "B-Lane-R": "R9"
+  },
+  "leases": {
+    "LEASE-ALIAS-EXT-0900-1000": {
+      "lease_id": "LEASE-ALIAS-EXT-0900-1000",
+      "party": "EXTERNAL-CLASS-ALIAS-MORNING",
+      "kind": "external-class",
+      "start": "2026-12-02T09:00:00+08:00",
+      "end": "2026-12-02T10:00:00+08:00",
+      "scope": "morning alias/lease joint L9+R9 class",
+      "cup_number": "BLUE-CUP-ALIAS-09",
+      "purchase_receipt_id": "PURCH-ALIAS-EXT1-MORNING",
+      "purchased_access_slots": [
+        {
+          "slot_id": "SLOT-ALIAS-EXT1-0900-1000",
+          "handles": [
+            "L9",
+            "R9"
+          ],
+          "entitlement": "joint seal class"
+        }
+      ]
+    },
+    "LEASE-ALIAS-EXT2-1000-1100": {
+      "lease_id": "LEASE-ALIAS-EXT2-1000-1100",
+      "party": "EXTERNAL-CLASS-ALIAS-SUCCESSOR",
+      "kind": "external-class",
+      "start": "2026-12-02T10:00:00+08:00",
+      "end": "2026-12-02T11:00:00+08:00",
+      "scope": "successor shift after B reclaims R9",
+      "cup_number": "BLUE-CUP-ALIAS-09",
+      "purchase_receipt_id": "PURCH-ALIAS-EXT2-SUCCESSOR",
+      "purchased_access_slots": [
+        {
+          "slot_id": "SLOT-ALIAS-EXT2-1000-1100",
+          "handles": [
+            "L9",
+            "R9"
+          ],
+          "entitlement": "successor class isolation"
+        }
+      ]
+    },
+    "LEASE-ALIAS-A-L-0830-1200": {
+      "lease_id": "LEASE-ALIAS-A-L-0830-1200",
+      "party": "TENANT-A",
+      "kind": "tenant-handle-window",
+      "start": "2026-12-02T08:30:00+08:00",
+      "end": "2026-12-02T12:00:00+08:00",
+      "scope": "A partial-period right to reclaim L9",
+      "valve": "L9",
+      "purchase_receipt_id": "PURCH-ALIAS-A-L-WINDOW"
+    },
+    "LEASE-ALIAS-B-R-0830-1030": {
+      "lease_id": "LEASE-ALIAS-B-R-0830-1030",
+      "party": "TENANT-B",
+      "kind": "tenant-handle-window",
+      "start": "2026-12-02T08:30:00+08:00",
+      "end": "2026-12-02T10:30:00+08:00",
+      "scope": "B partial-period right to reclaim R9 at 10:05",
+      "valve": "R9",
+      "purchase_receipt_id": "PURCH-ALIAS-B-R-WINDOW"
+    },
+    "LEASE-ALIAS-T-1100-1130": {
+      "lease_id": "LEASE-ALIAS-T-1100-1130",
+      "party": "VOUCHER-ALIAS-CUSTOMER",
+      "kind": "transparent-experience",
+      "start": "2026-12-02T11:00:00+08:00",
+      "end": "2026-12-02T11:30:00+08:00",
+      "scope": "transparent voucher after both tenant handles are returned",
+      "voucher_id": "VOUCHER-ALIAS-T-001",
+      "purchase_receipt_id": "PURCH-ALIAS-T-SLOT"
+    }
+  },
+  "vouchers": {
+    "VOUCHER-ALIAS-T-001": {
+      "voucher_id": "VOUCHER-ALIAS-T-001",
+      "customer": "VOUCHER-ALIAS-CUSTOMER",
+      "original_slot": "2026-12-02T11:00:00+08:00/2026-12-02T11:30:00+08:00",
+      "terms": "alias exercise transparent chip experience",
+      "status": "fulfilled",
+      "fulfillment_receipt_id": "RCP-MAKEUP-FULFILLED-VOUCHER-ALIAS-T-001"
+    }
+  },
+  "consents": [
+    {
+      "consent_id": "CONSENT-ALIAS-A-HANDOVER",
+      "at": "2026-12-02T08:58:00+08:00",
+      "lease_id": "LEASE-ALIAS-EXT-0900-1000",
+      "party": "TENANT-A",
+      "handle_reference": "铭牌甲-左",
+      "valve": "L9",
+      "level": "handover",
+      "evidence": null
+    },
+    {
+      "consent_id": "CONSENT-ALIAS-B-HANDOVER",
+      "at": "2026-12-02T08:58:00+08:00",
+      "lease_id": "LEASE-ALIAS-EXT-0900-1000",
+      "party": "TENANT-B",
+      "handle_reference": "B-RIGHT-ALIAS",
+      "valve": "R9",
+      "level": "handover",
+      "evidence": null
+    }
+  ],
+  "controls": {
+    "K9": {
+      "valve": "K9",
+      "public_name": "公柄 K-9",
+      "owner": "PUBLIC",
+      "open": true,
+      "custody_holder": "PUBLIC",
+      "custody_receipt_id": null,
+      "return_receipt_id": null,
+      "seal_id": null
+    },
+    "L9": {
+      "valve": "L9",
+      "public_name": "甲柄 L-9",
+      "owner": "TENANT-A",
+      "open": true,
+      "custody_holder": "TENANT-A",
+      "custody_receipt_id": "RCP-CUST-ALIAS-L9",
+      "return_receipt_id": "RCP-RET-ALIAS-L9",
+      "seal_id": null
+    },
+    "R9": {
+      "valve": "R9",
+      "public_name": "乙柄 R-9",
+      "owner": "TENANT-B",
+      "open": true,
+      "custody_holder": "TENANT-B",
+      "custody_receipt_id": "RCP-CUST-ALIAS-R9",
+      "return_receipt_id": "RCP-RET-ALIAS-R9",
+      "seal_id": null
+    }
+  },
+  "seals": {
+    "SEAL-ALIAS-L9-01": {
+      "seal_id": "SEAL-ALIAS-L9-01",
+      "document_type": "physical-seal-record/v1",
+      "valve": "L9",
+      "public_name": "甲柄 L-9",
+      "status": "removed",
+      "applied_at": "2026-12-02T09:01:00+08:00",
+      "applied_by": "office-duty-alias",
+      "lease_id": "LEASE-ALIAS-EXT-0900-1000",
+      "closed_position_observed": true,
+      "removed_at": "2026-12-02T10:20:00+08:00",
+      "removed_by": "tenant-A + office-duty",
+      "removal_reason": "A exercises its partial-period reclaim after the cooperative class"
+    },
+    "SEAL-ALIAS-R9-01": {
+      "seal_id": "SEAL-ALIAS-R9-01",
+      "document_type": "physical-seal-record/v1",
+      "valve": "R9",
+      "public_name": "乙柄 R-9",
+      "status": "removed",
+      "applied_at": "2026-12-02T09:01:00+08:00",
+      "applied_by": "office-duty-alias",
+      "lease_id": "LEASE-ALIAS-EXT-0900-1000",
+      "closed_position_observed": true,
+      "removed_at": "2026-12-02T10:06:00+08:00",
+      "removed_by": "tenant-B + office-duty",
+      "removal_reason": "B exercises partial-period reclaim right after morning class"
+    }
+  },
+  "receipts": {
+    "RCP-CUST-ALIAS-L9": {
+      "receipt_id": "RCP-CUST-ALIAS-L9",
+      "document_type": "control-custody-receipt/v1",
+      "at": "2026-12-02T09:00:00+08:00",
+      "valve": "L9",
+      "public_name": "甲柄 L-9",
+      "from_party": "TENANT-A",
+      "to_holder": "EXHIBITION-OFFICE",
+      "lease_id": "LEASE-ALIAS-EXT-0900-1000",
+      "consent_id": "CONSENT-ALIAS-A-HANDOVER",
+      "action": "actual_handle_control_taken",
+      "note": null,
+      "returnable": true
+    },
+    "RCP-CUST-ALIAS-R9": {
+      "receipt_id": "RCP-CUST-ALIAS-R9",
+      "document_type": "control-custody-receipt/v1",
+      "at": "2026-12-02T09:00:00+08:00",
+      "valve": "R9",
+      "public_name": "乙柄 R-9",
+      "from_party": "TENANT-B",
+      "to_holder": "EXHIBITION-OFFICE",
+      "lease_id": "LEASE-ALIAS-EXT-0900-1000",
+      "consent_id": "CONSENT-ALIAS-B-HANDOVER",
+      "action": "actual_handle_control_taken",
+      "note": null,
+      "returnable": true
+    },
+    "RCP-CHIP-ALIAS-BLUE-001": {
+      "receipt_id": "RCP-CHIP-ALIAS-BLUE-001",
+      "document_type": "chip-delivery-receipt/v1",
+      "at": "2026-12-02T09:05:00+08:00",
+      "token": "blue",
+      "token_id": "BLUE-ALIAS-0001",
+      "destination": "BLUE-CUP-ALIAS-09",
+      "cup_number": "BLUE-CUP-ALIAS-09",
+      "lease_id": "LEASE-ALIAS-EXT-0900-1000",
+      "observed_at_destination": true,
+      "witness_id": "WIT-ALIAS-BLUE-DIRECT-AFTER-CLOSE",
+      "fulfillable": true
+    },
+    "RCP-RET-ALIAS-R9": {
+      "receipt_id": "RCP-RET-ALIAS-R9",
+      "document_type": "control-return-receipt/v1",
+      "at": "2026-12-02T10:07:00+08:00",
+      "valve": "R9",
+      "public_name": "乙柄 R-9",
+      "from_holder": "EXHIBITION-OFFICE",
+      "to_party": "TENANT-B",
+      "lease_id": "LEASE-ALIAS-B-R-0830-1030",
+      "was_custodied": true,
+      "action": "control_returned_to_owner",
+      "reason": "R9 control returned to B",
+      "fulfillable": true
+    },
+    "RCP-CHIP-ALIAS-BLUE-NEXT": {
+      "receipt_id": "RCP-CHIP-ALIAS-BLUE-NEXT",
+      "document_type": "chip-delivery-receipt/v1",
+      "at": "2026-12-02T10:09:00+08:00",
+      "token": "blue",
+      "token_id": "BLUE-ALIAS-NEXT-0002",
+      "destination": "BLUE-CUP-ALIAS-09",
+      "cup_number": "BLUE-CUP-ALIAS-09",
+      "lease_id": "LEASE-ALIAS-EXT2-1000-1100",
+      "observed_at_destination": true,
+      "witness_id": null,
+      "fulfillable": true
+    },
+    "RCP-RET-ALIAS-L9": {
+      "receipt_id": "RCP-RET-ALIAS-L9",
+      "document_type": "control-return-receipt/v1",
+      "at": "2026-12-02T10:21:00+08:00",
+      "valve": "L9",
+      "public_name": "甲柄 L-9",
+      "from_holder": "EXHIBITION-OFFICE",
+      "to_party": "TENANT-A",
+      "lease_id": "LEASE-ALIAS-A-L-0830-1200",
+      "was_custodied": true,
+      "action": "control_returned_to_owner",
+      "reason": "L9 control returned to A",
+      "fulfillable": true
+    },
+    "RCP-MAKEUP-FULFILLED-VOUCHER-ALIAS-T-001": {
+      "receipt_id": "RCP-MAKEUP-FULFILLED-VOUCHER-ALIAS-T-001",
+      "document_type": "chip-delivery-receipt/v1",
+      "at": "2026-12-02T11:05:00+08:00",
+      "token": "transparent",
+      "token_id": "TRANSPARENT-ALIAS-001",
+      "destination": "TRANSPARENT-EXPERIENCE-PORT",
+      "cup_number": "BLUE-CUP-ALIAS-09",
+      "lease_id": "LEASE-ALIAS-T-1100-1130",
+      "observed_at_destination": true,
+      "witness_id": "WIT-ALIAS-TRANSPARENT-OPEN",
+      "fulfillable": true
+    }
+  },
+  "certificates": {
+    "CERT-14C3AD07BFC1ADD1B9": {
+      "document_type": "tube.isolation-certificate/v1",
+      "certificate_id": "CERT-14C3AD07BFC1ADD1B9",
+      "class_start_credential_id": "CLASS-START-ALIAS-0900",
+      "issued_by": "exhibition-office",
+      "issued_at": "2026-12-02T09:06:00+08:00",
+      "capability_id": "CAP-2457902d1828a6c77878",
+      "capability_digest": "d82f14e7142668c2a494d8e87df2b446ed58b20a19b94b27011a435b5e37a147",
+      "intake_record_id": "72a2de20daed14efc44842ab2fe3d292c8838bb3a355c3c34b60f6c5e22d1a43",
+      "logical_name": "alias-valve-lease",
+      "revision": "2026-12-02",
+      "protected_cup": {
+        "cup_node": "CUP_ALIAS_9",
+        "cup_number": "BLUE-CUP-ALIAS-09"
+      },
+      "lease_id": "LEASE-ALIAS-EXT-0900-1000",
+      "valid_from": "2026-12-02T09:00:00+08:00",
+      "valid_to": "2026-12-02T10:00:00+08:00",
+      "closure_group": [
+        {
+          "canonical": "L9",
+          "approved_handle": "甲柄 L-9",
+          "owner": "TENANT-A",
+          "physical_state": "closed",
+          "seal_id": "SEAL-ALIAS-L9-01",
+          "seal_status": "applied",
+          "custody_holder": "EXHIBITION-OFFICE",
+          "custody_receipt_id": "RCP-CUST-ALIAS-L9"
+        },
+        {
+          "canonical": "R9",
+          "approved_handle": "乙柄 R-9",
+          "owner": "TENANT-B",
+          "physical_state": "closed",
+          "seal_id": "SEAL-ALIAS-R9-01",
+          "seal_status": "applied",
+          "custody_holder": "EXHIBITION-OFFICE",
+          "custody_receipt_id": "RCP-CUST-ALIAS-R9"
+        }
+      ],
+      "red_verification": {
+        "witness_id": "WIT-ALIAS-RED-L9R9-CLOSED",
+        "witness_digest": "86a11e2aac0fbd3dd0a790aa719c559a5aeb65ca4efb2c7a29514017e419c48f",
+        "closed_valves": [
+          "L9",
+          "R9"
+        ],
+        "arrived": false,
+        "route_count": 0,
+        "blocked_encounters": [
+          {
+            "edge_id": "a9-e-j-l",
+            "pipe": "P-ALIAS-LEFT-FEED",
+            "from_node": "J9",
+            "valve": "L9",
+            "valve_label": "甲柄 L-9"
+          },
+          {
+            "edge_id": "a9-e-j-r",
+            "pipe": "P-ALIAS-RIGHT-FEED",
+            "from_node": "J9",
+            "valve": "R9",
+            "valve_label": "乙柄 R-9"
+          }
+        ]
+      },
+      "blue_delivery": {
+        "receipt_id": "RCP-CHIP-ALIAS-BLUE-001",
+        "token_id": "BLUE-ALIAS-0001",
+        "at": "2026-12-02T09:05:00+08:00",
+        "observed_at_cup": true
+      },
+      "status": "issued",
+      "digest": "ff18367dde815aab3fe3556a24888ee7d66a3c3b558622954a961c6273be34db"
+    }
+  },
+  "denials": {
+    "DENY-0001": {
+      "document_type": "office-denial-notice/v1",
+      "denial_id": "DENY-0001",
+      "at": "2026-12-02T10:10:00+08:00",
+      "code": "ISOLATION_CERTIFICATE_REFUSED",
+      "reasons": [
+        "custody lease for L9 is not active at certification time",
+        "valve R9 is physically open",
+        "valve R9 has no actually applied matching seal",
+        "control R9 was not actually handed over and held by the authorized custodian",
+        "custody lease for R9 is not active at certification time"
+      ],
+      "context": {
+        "capability_id": "CAP-80ceaa51079e85cbc205",
+        "intake_record_id": "72a2de20daed14efc44842ab2fe3d292c8838bb3a355c3c34b60f6c5e22d1a43",
+        "lease_id": "LEASE-ALIAS-EXT2-1000-1100",
+        "planned_closed_valves": [
+          "L9",
+          "R9"
+        ]
+      },
+      "actionable_next_steps": [
+        "obtain the missing handover consent and actual custody receipt",
+        "apply the matching physical seal and close the canonical valve set",
+        "or register and assess a different graph-valid closure under a valid lease"
+      ],
+      "fulfillable_receipt": true
+    }
+  },
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-02T08:40:00+08:00",
+      "kind": "lease_registered",
+      "lease_id": "LEASE-ALIAS-EXT-0900-1000",
+      "scope": "morning alias/lease joint L9+R9 class"
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-02T08:40:00+08:00",
+      "kind": "lease_registered",
+      "lease_id": "LEASE-ALIAS-EXT2-1000-1100",
+      "scope": "successor shift after B reclaims R9"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-02T08:40:00+08:00",
+      "kind": "lease_registered",
+      "lease_id": "LEASE-ALIAS-A-L-0830-1200",
+      "scope": "A partial-period right to reclaim L9"
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-02T08:40:00+08:00",
+      "kind": "lease_registered",
+      "lease_id": "LEASE-ALIAS-B-R-0830-1030",
+      "scope": "B partial-period right to reclaim R9 at 10:05"
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-02T08:40:00+08:00",
+      "kind": "lease_registered",
+      "lease_id": "LEASE-ALIAS-T-1100-1130",
+      "scope": "transparent voucher after both tenant handles are returned"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-02T08:40:00+08:00",
+      "kind": "voucher_registered",
+      "voucher_id": "VOUCHER-ALIAS-T-001",
+      "status": "accepted"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-02T08:58:00+08:00",
+      "kind": "consent_recorded",
+      "consent_id": "CONSENT-ALIAS-A-HANDOVER",
+      "party": "TENANT-A",
+      "valve": "L9",
+      "level": "handover",
+      "lease_id": "LEASE-ALIAS-EXT-0900-1000"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-02T08:58:00+08:00",
+      "kind": "consent_recorded",
+      "consent_id": "CONSENT-ALIAS-B-HANDOVER",
+      "party": "TENANT-B",
+      "valve": "R9",
+      "level": "handover",
+      "lease_id": "LEASE-ALIAS-EXT-0900-1000"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-02T09:00:00+08:00",
+      "kind": "control_handed_over",
+      "receipt_id": "RCP-CUST-ALIAS-L9",
+      "valve": "L9",
+      "from_party": "TENANT-A",
+      "to_holder": "EXHIBITION-OFFICE",
+      "lease_id": "LEASE-ALIAS-EXT-0900-1000"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-02T09:00:00+08:00",
+      "kind": "control_handed_over",
+      "receipt_id": "RCP-CUST-ALIAS-R9",
+      "valve": "R9",
+      "from_party": "TENANT-B",
+      "to_holder": "EXHIBITION-OFFICE",
+      "lease_id": "LEASE-ALIAS-EXT-0900-1000"
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-02T09:01:00+08:00",
+      "kind": "valve_closed_with_seal",
+      "seal_id": "SEAL-ALIAS-L9-01",
+      "valve": "L9",
+      "operator": "office-duty-alias"
+    },
+    {
+      "seq": 12,
+      "at": "2026-12-02T09:01:00+08:00",
+      "kind": "valve_closed_with_seal",
+      "seal_id": "SEAL-ALIAS-R9-01",
+      "valve": "R9",
+      "operator": "office-duty-alias"
+    },
+    {
+      "seq": 13,
+      "at": "2026-12-02T09:05:00+08:00",
+      "kind": "chip_delivered",
+      "receipt_id": "RCP-CHIP-ALIAS-BLUE-001",
+      "token": "blue",
+      "token_id": "BLUE-ALIAS-0001",
+      "cup_number": "BLUE-CUP-ALIAS-09",
+      "lease_id": "LEASE-ALIAS-EXT-0900-1000"
+    },
+    {
+      "seq": 14,
+      "at": "2026-12-02T09:06:00+08:00",
+      "kind": "isolation_certificate_issued",
+      "certificate_id": "CERT-14C3AD07BFC1ADD1B9",
+      "class_start_credential_id": "CLASS-START-ALIAS-0900",
+      "lease_id": "LEASE-ALIAS-EXT-0900-1000",
+      "valves": [
+        "L9",
+        "R9"
+      ]
+    },
+    {
+      "seq": 15,
+      "at": "2026-12-02T10:06:00+08:00",
+      "kind": "seal_removed_and_valve_opened",
+      "seal_id": "SEAL-ALIAS-R9-01",
+      "valve": "R9",
+      "operator": "tenant-B + office-duty",
+      "reason": "B exercises partial-period reclaim right after morning class"
+    },
+    {
+      "seq": 16,
+      "at": "2026-12-02T10:07:00+08:00",
+      "kind": "control_returned",
+      "receipt_id": "RCP-RET-ALIAS-R9",
+      "valve": "R9",
+      "to_party": "TENANT-B",
+      "was_custodied": true
+    },
+    {
+      "seq": 17,
+      "at": "2026-12-02T10:09:00+08:00",
+      "kind": "chip_delivered",
+      "receipt_id": "RCP-CHIP-ALIAS-BLUE-NEXT",
+      "token": "blue",
+      "token_id": "BLUE-ALIAS-NEXT-0002",
+      "cup_number": "BLUE-CUP-ALIAS-09",
+      "lease_id": "LEASE-ALIAS-EXT2-1000-1100"
+    },
+    {
+      "seq": 18,
+      "at": "2026-12-02T10:10:00+08:00",
+      "kind": "certificate_or_control_refused",
+      "denial_id": "DENY-0001",
+      "code": "ISOLATION_CERTIFICATE_REFUSED",
+      "reasons": [
+        "custody lease for L9 is not active at certification time",
+        "valve R9 is physically open",
+        "valve R9 has no actually applied matching seal",
+        "control R9 was not actually handed over and held by the authorized custodian",
+        "custody lease for R9 is not active at certification time"
+      ]
+    },
+    {
+      "seq": 19,
+      "at": "2026-12-02T10:20:00+08:00",
+      "kind": "seal_removed_and_valve_opened",
+      "seal_id": "SEAL-ALIAS-L9-01",
+      "valve": "L9",
+      "operator": "tenant-A + office-duty",
+      "reason": "A exercises its partial-period reclaim after the cooperative class"
+    },
+    {
+      "seq": 20,
+      "at": "2026-12-02T10:21:00+08:00",
+      "kind": "control_returned",
+      "receipt_id": "RCP-RET-ALIAS-L9",
+      "valve": "L9",
+      "to_party": "TENANT-A",
+      "was_custodied": true
+    },
+    {
+      "seq": 21,
+      "at": "2026-12-02T11:05:00+08:00",
+      "kind": "chip_delivered",
+      "receipt_id": "RCP-MAKEUP-FULFILLED-VOUCHER-ALIAS-T-001",
+      "token": "transparent",
+      "token_id": "TRANSPARENT-ALIAS-001",
+      "cup_number": "BLUE-CUP-ALIAS-09",
+      "lease_id": "LEASE-ALIAS-T-1100-1130"
+    },
+    {
+      "seq": 22,
+      "at": "2026-12-02T11:05:00+08:00",
+      "kind": "voucher_makeup_fulfilled",
+      "voucher_id": "VOUCHER-ALIAS-T-001",
+      "receipt_id": "RCP-MAKEUP-FULFILLED-VOUCHER-ALIAS-T-001"
+    }
+  ]
+}

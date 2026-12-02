@@ -1,0 +1,33 @@
+{
+  "schema": "tube-directed-graph/1",
+  "title": "Busy day: public K split into A-owned L and B-owned R",
+  "cup": {
+    "node": "CUP_BLUE_204",
+    "number": "BLUE-CUP-204"
+  },
+  "nodes": [
+    {"id": "A_RED", "type": "source", "label": "Tenant A cylinder: red chips", "cylinder": "A", "token": "red"},
+    {"id": "B_BLUE", "type": "source", "label": "Tenant B cylinder: blue chips", "cylinder": "B", "token": "blue"},
+    {"id": "T_TRANSPARENT", "type": "source", "label": "Accepted afternoon transparent-chip experience voucher", "token": "transparent", "voucher": "VOUCHER-TRANSPARENT-PM-001"},
+    {"id": "K", "type": "valve", "label": "Public handle K", "owner": "PUBLIC"},
+    {"id": "J_K", "type": "junction", "label": "Fork after public handle K"},
+    {"id": "L", "type": "valve", "label": "Tenant A left-branch handle L", "owner": "TENANT-A"},
+    {"id": "R", "type": "valve", "label": "Tenant B right-branch handle R", "owner": "TENANT-B"},
+    {"id": "CUP_BLUE_204", "type": "cup", "label": "Protected borrowed blue cup", "cup_number": "BLUE-CUP-204"}
+  ],
+  "valves": [
+    {"id": "K", "name": "公柄 K", "aliases": ["K-01", "Public-K"], "owner": "PUBLIC", "note": "Common red/transparent trunk before the fork."},
+    {"id": "L", "name": "甲柄 L", "aliases": ["L-01", "A-Left-L"], "owner": "TENANT-A", "note": "Left red branch."},
+    {"id": "R", "name": "乙柄 R", "aliases": ["R-01", "B-Right-R"], "owner": "TENANT-B", "note": "Right red branch."}
+  ],
+  "edges": [
+    {"id": "b-e-red-k", "from": "A_RED", "to": "K", "pipe": "P-BUSY-RED-K"},
+    {"id": "b-e-transparent-k", "from": "T_TRANSPARENT", "to": "K", "pipe": "P-BUSY-TRANSPARENT-K"},
+    {"id": "b-e-k-j", "from": "K", "to": "J_K", "pipe": "P-BUSY-K-FORK"},
+    {"id": "b-e-j-l", "from": "J_K", "to": "L", "pipe": "P-BUSY-LEFT-FEED"},
+    {"id": "b-e-l-cup", "from": "L", "to": "CUP_BLUE_204", "pipe": "P-BUSY-LEFT-CUP"},
+    {"id": "b-e-j-r", "from": "J_K", "to": "R", "pipe": "P-BUSY-RIGHT-FEED"},
+    {"id": "b-e-r-cup", "from": "R", "to": "CUP_BLUE_204", "pipe": "P-BUSY-RIGHT-CUP"},
+    {"id": "b-e-blue-direct", "from": "B_BLUE", "to": "CUP_BLUE_204", "pipe": "P-BUSY-BLUE-DIRECT"}
+  ]
+}

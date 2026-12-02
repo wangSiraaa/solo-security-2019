@@ -1,0 +1,17 @@
+{
+  "document_type": "tube.external-clearance/v1",
+  "class_start_credential_id": "CLASS-START-DAILY-0800",
+  "certificate_id": "CERT-830A1D3B1AB17AC9E2",
+  "certificate_digest": "996080342cfcf67a5c94de52e196b00b5e010caa04b479944fd991e7c8d9eb9f",
+  "protected_cup_number": "BLUE-CUP-DAILY-01",
+  "approved_sealed_handles": [
+    "D"
+  ],
+  "valid_lease": {
+    "lease_id": "LEASE-DAILY-CLASS-0800-0830",
+    "start": "2026-12-02T08:00:00+08:00",
+    "end": "2026-12-02T08:30:00+08:00"
+  },
+  "issued_at": "2026-12-02T08:10:00+08:00",
+  "status": "certified"
+}

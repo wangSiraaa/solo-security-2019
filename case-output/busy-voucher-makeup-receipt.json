@@ -1,0 +1,13 @@
+{
+  "receipt_id": "RCP-MAKEUP-FULFILLED-VOUCHER-TRANSPARENT-PM-001",
+  "document_type": "chip-delivery-receipt/v1",
+  "at": "2026-12-09T15:05:00+08:00",
+  "token": "transparent",
+  "token_id": "TRANSPARENT-MAKEUP-0001",
+  "destination": "TRANSPARENT-EXPERIENCE-PORT",
+  "cup_number": "BLUE-CUP-204",
+  "lease_id": "LEASE-BUSY-TRANSPARENT-MAKEUP-20261209-1500",
+  "observed_at_destination": true,
+  "witness_id": "WIT-BUSY-TRANSPARENT-MAKEUP",
+  "fulfillable": true
+}

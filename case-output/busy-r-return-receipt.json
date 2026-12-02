@@ -1,0 +1,14 @@
+{
+  "receipt_id": "RCP-RET-BUSY-R",
+  "document_type": "control-return-receipt/v1",
+  "at": "2026-12-02T10:05:00+08:00",
+  "valve": "R",
+  "public_name": "乙柄 R",
+  "from_holder": "TENANT-B",
+  "to_party": "TENANT-B",
+  "lease_id": "LEASE-BUSY-B-R-0830-1200",
+  "was_custodied": false,
+  "action": "control_confirmed_remaining_with_owner",
+  "reason": "After shift change B reclaims its own R; R was not part of the K certification closure group.",
+  "fulfillable": true
+}

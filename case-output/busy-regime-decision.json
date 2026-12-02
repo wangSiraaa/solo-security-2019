@@ -1,0 +1,15 @@
+{
+  "decision_id": "DECISION-BUSY-20261202-K",
+  "decided_by": "developer-on-call",
+  "decided_at": "2026-12-02T08:55:00+08:00",
+  "customer_consent_id": "CUSTOMER-CONSENT-EITHER-REGIME-0855",
+  "chosen_regime": "K_CONTRACTOR_WHOLE_EVENT_BOUNDARY",
+  "why": [
+    "K is the single common trunk before both red branches; closing and sealing K cuts both red routes.",
+    "It does not require A and B to surrender L and R simultaneously, so B's later R reclaim cannot invalidate the class certificate.",
+    "L and R remain with their tenants and are available for their own partial periods.",
+    "The cost is that K cannot carry the afternoon transparent voucher during the sealed event; that voucher is rescheduled to a concrete real makeup slot."
+  ],
+  "class_credential_recipient": "EXTERNAL-CLASS-3B teacher",
+  "class_credential_issued_by": "exhibition-office after capability, custody, seal, blue delivery and red replay"
+}

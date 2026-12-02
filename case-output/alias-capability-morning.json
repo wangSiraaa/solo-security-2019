@@ -1,0 +1,165 @@
+{
+  "document_type": "tube.isolation-assessment/v1",
+  "issued_by": "signer:internal-draftsman",
+  "issued_at": "2026-12-02T09:02:00+08:00",
+  "intake": {
+    "store": "/workspace/case-output/cabinet",
+    "record_id": "72a2de20daed14efc44842ab2fe3d292c8838bb3a355c3c34b60f6c5e22d1a43",
+    "name": "alias-valve-lease",
+    "revision": "2026-12-02",
+    "graph_file": "graph.json",
+    "graph_sha256": "bcf64b97082e4253c06a99009bf4ca84f73b72066b2f3dace282c8a6add52308"
+  },
+  "request": {
+    "request_id": "REQ-ALIAS-JOINT-L9-R9",
+    "target_cup_number": "BLUE-CUP-ALIAS-09",
+    "protected_token": "red",
+    "required_token": "blue",
+    "closed_handles": [
+      "铭牌甲-左",
+      "B-RIGHT-ALIAS"
+    ],
+    "lease": {
+      "lease_id": "LEASE-ALIAS-EXT-0900-1000",
+      "party": "EXTERNAL-CLASS-ALIAS-MORNING",
+      "start": "2026-12-02T09:00:00+08:00",
+      "end": "2026-12-02T10:00:00+08:00",
+      "scope": "morning alias/lease joint L9+R9 class"
+    }
+  },
+  "target": {
+    "cup_node": "CUP_ALIAS_9",
+    "cup_number": "BLUE-CUP-ALIAS-09"
+  },
+  "protected": {
+    "token": "red",
+    "source_node": "A9_RED"
+  },
+  "required_delivery": {
+    "token": "blue",
+    "source_node": "B9_BLUE"
+  },
+  "planned_closed_valves": [
+    {
+      "canonical": "L9",
+      "public_name": "甲柄 L-9",
+      "requested_nameplate": "铭牌甲-左",
+      "owner": "TENANT-A",
+      "nameplates": [
+        "L9",
+        "甲柄 L-9",
+        "L9",
+        "铭牌甲-左",
+        "A-LEFT-ALIAS",
+        "A-Lane-L"
+      ]
+    },
+    {
+      "canonical": "R9",
+      "public_name": "乙柄 R-9",
+      "requested_nameplate": "B-RIGHT-ALIAS",
+      "owner": "TENANT-B",
+      "nameplates": [
+        "R9",
+        "乙柄 R-9",
+        "R9",
+        "铭牌乙-右",
+        "B-RIGHT-ALIAS",
+        "B-Lane-R"
+      ]
+    }
+  ],
+  "evaluation": {
+    "schema": "tube-cut-evaluation/1",
+    "graph_title": "Alias and lease exercise: different nameplates on the same physical valves",
+    "target_cup_node": "CUP_ALIAS_9",
+    "closed_valves": [
+      "L9",
+      "R9"
+    ],
+    "protected_source": "A9_RED",
+    "baseline_protected_path_count": 2,
+    "protected_reachable_after_closure": false,
+    "residual_path_count": 0,
+    "residual_paths": [],
+    "blocked_encounters": [
+      {
+        "edge_id": "a9-e-j-l",
+        "pipe": "P-ALIAS-LEFT-FEED",
+        "from_node": "J9",
+        "valve": "L9",
+        "valve_label": "甲柄 L-9"
+      },
+      {
+        "edge_id": "a9-e-j-r",
+        "pipe": "P-ALIAS-RIGHT-FEED",
+        "from_node": "J9",
+        "valve": "R9",
+        "valve_label": "乙柄 R-9"
+      }
+    ],
+    "relevant_closed_valves": [
+      "L9",
+      "R9"
+    ],
+    "irrelevant_closed_valves": [],
+    "required_delivery": {
+      "source": "B9_BLUE",
+      "arrives": true,
+      "path_count": 1,
+      "routes": [
+        {
+          "source": "B9_BLUE",
+          "target": "CUP_ALIAS_9",
+          "nodes": [
+            "B9_BLUE",
+            "CUP_ALIAS_9"
+          ],
+          "edges": [
+            "a9-e-blue-direct"
+          ],
+          "pipes": [
+            "P-ALIAS-BLUE-DIRECT"
+          ],
+          "valves": [],
+          "route": "P-ALIAS-BLUE-DIRECT"
+        }
+      ],
+      "blocked_encounters": []
+    },
+    "cut_is_valid": true
+  },
+  "decision": "capable",
+  "disclosure": {
+    "document_type": "tube.external-disclosure/v1",
+    "protected_cup_number": "BLUE-CUP-ALIAS-09",
+    "approved_sealed_handles": [
+      "甲柄 L-9",
+      "乙柄 R-9"
+    ],
+    "valid_lease": {
+      "lease_id": "LEASE-ALIAS-EXT-0900-1000",
+      "party": "EXTERNAL-CLASS-ALIAS-MORNING",
+      "start": "2026-12-02T09:00:00+08:00",
+      "end": "2026-12-02T10:00:00+08:00",
+      "scope": "morning alias/lease joint L9+R9 class"
+    }
+  },
+  "access_boundary": {
+    "internal_graph_reader": "signer:internal-draftsman",
+    "external_visible_fields": [
+      "protected_cup_number",
+      "approved_sealed_handles",
+      "valid_lease"
+    ],
+    "withheld_from_external": [
+      "nodes",
+      "edges",
+      "pipe ids",
+      "residual route details",
+      "other tenants' hidden pipe locations"
+    ]
+  },
+  "assessment_id": "CAP-2457902d1828a6c77878",
+  "digest": "d82f14e7142668c2a494d8e87df2b446ed58b20a19b94b27011a435b5e37a147"
+}

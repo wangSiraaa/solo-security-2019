@@ -1,0 +1,28 @@
+{
+  "document_type": "office-denial-notice/v1",
+  "denial_id": "DENY-0001",
+  "at": "2026-12-02T10:10:00+08:00",
+  "code": "ISOLATION_CERTIFICATE_REFUSED",
+  "reasons": [
+    "custody lease for L9 is not active at certification time",
+    "valve R9 is physically open",
+    "valve R9 has no actually applied matching seal",
+    "control R9 was not actually handed over and held by the authorized custodian",
+    "custody lease for R9 is not active at certification time"
+  ],
+  "context": {
+    "capability_id": "CAP-80ceaa51079e85cbc205",
+    "intake_record_id": "72a2de20daed14efc44842ab2fe3d292c8838bb3a355c3c34b60f6c5e22d1a43",
+    "lease_id": "LEASE-ALIAS-EXT2-1000-1100",
+    "planned_closed_valves": [
+      "L9",
+      "R9"
+    ]
+  },
+  "actionable_next_steps": [
+    "obtain the missing handover consent and actual custody receipt",
+    "apply the matching physical seal and close the canonical valve set",
+    "or register and assess a different graph-valid closure under a valid lease"
+  ],
+  "fulfillable_receipt": true
+}
